@@ -1,0 +1,7 @@
+{% if page.layout == 'landing' %}
+<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
+<script defer src="{{ '/assets/js/hero-network.js' | relative_url }}"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":{{ site.social.name | jsonify }},"jobTitle":{{ site.tagline | jsonify }},"url":{{ site.url | jsonify }},"sameAs":{{ site.social.links | jsonify }}}
+</script>
+{% endif %}
